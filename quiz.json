@@ -1,0 +1,258 @@
+{    
+    "zamkniete": [
+        {
+            "pytanie": "Co to jest zmienna w programowaniu?",
+            "odpowiedzi": [ 
+                {
+                    "opcja": "Instrukcja powtarzająca się w kółko",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "Miejsce w pamięci do przechowywania danych",
+                    "czy_prawdziwa": true
+                },
+                {
+                    "opcja": "Znak do kończenia programu",
+                    "czy_prawdziwa": false
+                }
+            ] 
+        },
+        {
+            "pytanie": "Jakim typem danych zazwyczaj jest tekst w programach?",
+            "odpowiedzi": [
+                {
+                    "opcja": "String",
+                    "czy_prawdziwa": true
+                },
+                {
+                    "opcja": "Integer",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "Boolean",
+                    "czy_prawdziwa": false
+                }
+            ] 
+        },
+        {
+            "pytanie": "Co oznacza symbol '=' w programowaniu?",
+            "odpowiedzi": [
+                {
+                    "opcja": "Porównanie dwóch wartości",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "Przypisanie wartości do zmiennej",
+                    "czy_prawdziwa": true
+                },
+                {
+                    "opcja": "Dodawanie liczb",
+                    "czy_prawdziwa": false
+                }
+            ] 
+        },
+        {
+            "pytanie": "Do czego służy 'if'?",
+            "odpowiedzi": [
+                {
+                    "opcja": "Do powtarzania kodu wiele razy",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "Do komentowania kodu",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "Do wykonania kodu tylko wtedy, gdy warunek jest spełniony",
+                    "czy_prawdziwa": true
+                }
+            ] 
+        },
+        {
+            "pytanie": "Jakim słowem kluczowym definiujemy funkcję?",
+            "odpowiedzi": [
+                {
+                    "opcja": "key",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "def",
+                    "czy_prawdziwa": true
+                },
+                {
+                    "opcja": "function",
+                    "czy_prawdziwa": false
+                }
+            ] 
+        },
+        {
+            "pytanie": "Jaki typ danych w Pythonie oznacza listę?",
+            "odpowiedzi": [
+                {
+                    "opcja": "set",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "dict",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "list",
+                    "czy_prawdziwa": true
+                }
+            ] 
+        },
+        {
+            "pytanie": "Co zwróci wyrażenie len('Hello')?",
+            "odpowiedzi": [
+                {
+                    "opcja": "5",
+                    "czy_prawdziwa": true
+                },
+                {
+                    "opcja": "Hello",
+                    "czy_prawdziwa": true
+                },
+                {
+                    "opcja": "4",
+                    "czy_prawdziwa": false
+                }
+            ] 
+        },
+        {
+            "pytanie": "Jakim znakiem rozpoczyna się komentarz w Pythonie?",
+            "odpowiedzi": [
+                {
+                    "opcja": "//",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "#",
+                    "czy_prawdziwa": true
+                },
+                {
+                    "opcja": "@",
+                    "czy_prawdziwa": false
+                }
+            ] 
+        },
+        {
+            "pytanie": "Co się stanie, jeśli spróbujesz podzielić liczbę przez 0?",
+            "odpowiedzi": [
+                {
+                    "opcja": "Program zwróci wynik 0",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "Program zgłosi błąd",
+                    "czy_prawdziwa": true
+                },
+                {
+                    "opcja": "Program zwróci nieskończoność",
+                    "czy_prawdziwa": false
+                }
+            ] 
+        },
+        {
+            "pytanie": "Co to jest pętla w programowaniu?",
+            "odpowiedzi": [
+                {
+                    "opcja": "Struktura powtarzająca fragment kodu",
+                    "czy_prawdziwa": true
+                },
+                {
+                    "opcja": "Zmienna przechowująca liczby",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "Lista",
+                    "czy_prawdziwa": false
+                }
+            ] 
+        },
+        {
+            "pytanie": "Czym się różni operator '==' od '='?",
+            "odpowiedzi": [
+                {
+                    "opcja": "'==' przypisuje wartość, a '=' porównuje",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "Niczym się nie różnią",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "'==' porównuje wartości, a '=' przypisuje",
+                    "czy_prawdziwa": true
+                }
+            ] 
+        },
+        {
+            "pytanie": "Co wypisze kod: print('Hello' + 'World')?",
+            "odpowiedzi": [
+                {
+                    "opcja": "Hello+World",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "Hello World",
+                    "czy_prawdziwa": false
+                },
+                {
+                    "opcja": "HelloWorld",
+                    "czy_prawdziwa": true
+                }
+            ]
+        }
+    ],
+    "otwarte": [
+        {
+            "pytanie": "Podaj nazwę funkcji w Pythonie, która zwraca długość listy.",
+            "poprawna_odpowiedz": "len"
+        },
+        {
+            "pytanie": "Co trzeba wpisać, aby wczytać dane od użytkownika w konsoli: .....('Podaj imie:')?",
+            "poprawna_odpowiedz": "input"
+        },
+        {
+            "pytanie": "Co wyświetli print('Hello'[1])?",
+            "poprawna_odpowiedz": "e"
+        },
+        {
+            "pytanie": "Co wyświetli print(len('Python'))?",
+            "poprawna_odpowiedz": "6"
+        },
+        {
+            "pytanie": "Co wyświetli print(10 // 3)?",
+            "poprawna_odpowiedz": "3"
+        },
+        {
+            "pytanie": "Co wyświetli print('Alex' * 3)?",
+            "poprawna_odpowiedz": "AlexAlexAlex"
+        },
+        {
+            "pytanie": "Jakim słowem w Pythonie tworzy się klasę?",
+            "poprawna_odpowiedz": "class"
+        },
+        {
+            "pytanie": "Uzupełnij kod. Wpisz w lukę brakujący fragment kodu: pusta_lista = .....",
+            "poprawna_odpowiedz": "[]"
+        },
+        {
+            "pytanie": "Co wyświetli print(5 % 2)?",
+            "poprawna_odpowiedz": "1"
+        },
+        {
+            "pytanie": "Gdy obsługujemy wyjątki, używamy słowa 'try' i '.....'?",
+            "poprawna_odpowiedz": "except"
+        },
+        {
+            "pytanie": "Jakim słowem oznacza się brak wartości?",
+            "poprawna_odpowiedz": "None"
+        },
+        {
+            "pytanie": "Uzupełnij kod. Wpisz w lukę brakujący fragment kodu: for i in .....(10):",
+            "poprawna_odpowiedz": "range"
+        }
+    ]
+}
